@@ -1,5 +1,6 @@
 # RF003 
 Registrar al usuario (nombres, dirección, localidad, código postal, país, datos de tarjeta de crédito, preferencias de envío).
+
 ## HU004 REGISTRO DE USUARIO
 Como usuario, quiero poderme registrar en la página con mi información personal, y preferencias de envío para poder tener una experiencia personalizada y que mi información este guardada.
 ### Wireframe
@@ -12,7 +13,7 @@ Como usuario, quiero poderme registrar en la página con mi información persona
 * 	El correo electrónico deberá ser validado y deberá ser único
 *       Los campos no pueden estar vacíos.
 
-##HU005 Botón registro
+## HU005 Botón registro
 Como usuario, quiero tener acceso a un botón que me permita registrarme en caso de que no lo esté o iniciar sesión para poder acceder a mi cuenta de manera más rápida
 ### Wireframe
 ![image](https://user-images.githubusercontent.com/132705100/236923933-3e1e51f9-3064-4e16-a770-e7c12b470f8d.png)
@@ -22,7 +23,7 @@ Como usuario, quiero tener acceso a un botón que me permita registrarme en caso
 * 	El botón debe ser fácil de ver para cualquier usuario.
 * 	El botón deberá ser compatible con los diferentes sistemas operativos y navegadores.
 
-##HU006 Iniciar sesión
+## HU006 Iniciar sesión
 Como usuario, deseo poder iniciar sesión mediante mi usuario y contraseña una vez ya esté registrado en el sistema, para mejorar mi experiencia en el sitio web.
 ### Wireframe
 ![image](https://user-images.githubusercontent.com/132705100/236924181-3a860e38-45ee-42ff-9fbc-140841bd89c9.png)
