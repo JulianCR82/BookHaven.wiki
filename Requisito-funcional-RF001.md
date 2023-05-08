@@ -1,6 +1,6 @@
 # RQF001:
 Tener una barra de búsqueda para encontrar los libros por autor, libro o ISBN.
-## HU001 
+## HU003 Barra de busqueda
 Como usuario, quiero tener acceso a una barra de búsqueda que me permita buscar libros por autor, titulo o ISBN para poder buscar información sobre los libros que me interesan
 ### Wireframe
 ![image](https://user-images.githubusercontent.com/132705100/236919776-326587e4-4827-49cb-b705-f99ab9eb4b10.png)
