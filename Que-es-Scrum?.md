@@ -1,1 +1,9 @@
-Scrum, es un marco de trabajo del desarrollo ágil de software, es un proceso en el que se aplican un conjunto de buenas practicas para trabajar colaborativamente, logrando asi, el mejor resultado posible en cada uno de los proyectos. Se trabaja en lo más importante de cada proyecto, en una serie de sprints que duran alrededor de 2 semanas, de esta manera, se puede tener un entregable con una funcionalidad realizada al final de cada sprint.
+Scrum es un marco de trabajo ágil utilizado en el desarrollo de software y otros proyectos complejos. Fue creado como una forma de abordar los desafíos de los enfoques tradicionales de gestión de proyectos que pueden resultar rígidos e inflexibles.
+
+Scrum se basa en la idea de dividir el trabajo en ciclos iterativos y en colaboración constante entre los miembros del equipo. Estos ciclos se conocen como "sprints" y generalmente tienen una duración fija de dos a cuatro semanas. Al comienzo de cada sprint, el equipo planifica las tareas que se realizarán durante ese período.
+
+El equipo de Scrum está compuesto por diferentes roles. El "Product Owner" es responsable de definir y priorizar los elementos del proyecto en una lista conocida como "Product Backlog". El "Scrum Master" es el encargado de asegurar que el equipo siga los principios y prácticas de Scrum y ayuda a resolver cualquier impedimento que pueda surgir. El equipo de desarrollo es responsable de llevar a cabo el trabajo necesario para entregar los incrementos de producto durante cada sprint.
+
+Durante el sprint, el equipo tiene reuniones diarias cortas llamadas "Daily Scrums" para sincronizarse y revisar el progreso. Al final de cada sprint, se lleva a cabo una revisión del trabajo realizado y una retrospectiva para identificar áreas de mejora.
+
+Scrum se enfoca en la entrega incremental de valor, lo que significa que en cada sprint se espera obtener un producto o una funcionalidad que pueda ser potencialmente entregada al cliente. Esto permite obtener retroalimentación temprana y ajustar los objetivos del proyecto según sea necesario
